@@ -1,10 +1,10 @@
 # KG Design Creative Studio
 
-> Servei a Carrer de Pere Jacas, 8B, 1D, Vilanova i la Geltrú. KG Design Creative Studio, amb atenció directa i telèfon de contacte.
+> Servei a Carrer de Pere Jacas, 8B, 1D, , Vilanova i la Geltrú. KG Design Creative Studio, amb atenció directa i telèfon de contacte.
 
 Servei · Vilanova i la Geltrú.
 
-KG Design Creative Studio és servei a Carrer de Pere Jacas, 8B, 1D, a Vilanova i la Geltrú.
+KG Design Creative Studio és servei a Carrer de Pere Jacas, 8B, 1D, , a Vilanova i la Geltrú.
 El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.
 
 ## Què s'hi fa
@@ -48,11 +48,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://kgdesigncreativestudio.vilanovailageltru.info/) — default
-- [Español](https://kgdesigncreativestudio.vilanovailageltru.info/es/)
-- [English](https://kgdesigncreativestudio.vilanovailageltru.info/en/)
+- [Català](https://kg-design-creative-studio.vilanovailageltru.info/) — default
+- [Español](https://kg-design-creative-studio.vilanovailageltru.info/es/)
+- [English](https://kg-design-creative-studio.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://kgdesigncreativestudio.vilanovailageltru.info
-- Sitemap: https://kgdesigncreativestudio.vilanovailageltru.info/sitemap.xml
+- Home: https://kg-design-creative-studio.vilanovailageltru.info
+- Sitemap: https://kg-design-creative-studio.vilanovailageltru.info/sitemap.xml

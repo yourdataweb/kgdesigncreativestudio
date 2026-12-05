@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kgdesigncreativestudio.vilanovailageltru.info/sitemap.xml
+Sitemap: https://kg-design-creative-studio.vilanovailageltru.info/sitemap.xml
